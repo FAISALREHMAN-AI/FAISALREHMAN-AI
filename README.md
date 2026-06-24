@@ -1,16 +1,112 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**FAISALREHMAN-AI/FAISALREHMAN-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+ML+Engineer;Deep+Learning+%7C+PyTorch;Computer+Vision+%7C+YOLOv8;Full-Stack+AI+%7C+Django+%2B+React" alt="Typing SVG" />
 
-Here are some ideas to get you started:
+# Building Intelligent Systems That Ship 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**BSCS Student @ Minhaj University Lahore · AI/ML Specialization**
+1 year of hands-on experience designing and deploying production-grade ML systems — from classical pipelines to deep learning, computer vision, and full-stack AI applications.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-faisal--rehman.lovable.app-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://faisal-rehman.lovable.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-faisal--rehman--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faisal-rehman-ai)
+[![Email](https://img.shields.io/badge/Email-faisalrehhman9@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faisalrehhman9@gmail.com)
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-Advanced-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+
+**Deep Learning & ML**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+**MLOps & DevOps**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+## 🚧 Currently Building
+
+```python
+current_project = {
+    "name"   : "SmartAssist — Full-Stack AI Chatbot",
+    "stack"  : ["Django REST Framework", "React.js", "Groq API", "Docker", "PostgreSQL"],
+    "model"  : "llama-3.3-70b-versatile via Groq",
+    "status" : "🟢 Active Development",
+    "goal"   : "Production-grade conversational AI with secure token auth & async pipelines"
+}
+```
+
+---
+
+## 📦 Featured Projects
+
+| Project | Stack | Highlights |
+|--------|-------|------------|
+| 🤖 **SmartAssist Chatbot** | Django · React · Gemini · Groq · Docker | Decoupled full-stack AI with server-side token auth & PostgreSQL sessions |
+| 👁️ **NIDS using YOLOv8** | YOLOv8 Nano · OpenCV · Python | Real-time edge inference at 30+ FPS with threat confidence overlay |
+| 📈 **LSTM Stock Forecasting** | PyTorch · FastAPI · MLflow · Docker | Production MLOps engine with model registry & Docker-packaged retraining |
+| 🧠 **Deep Learning Suite** | PyTorch · ANN · CNN · RNN | Churn prediction, plant disease CV, and sequential data pipelines |
+| 🔐 **Fraud Detection** | Scikit-Learn · SMOTE · Ensemble | Imbalanced-class financial anomaly detection with 87%+ R² |
+| 📊 **Customer Segmentation** | K-Means · Matplotlib · Seaborn | Retail behavior clustering with Elbow Method optimization |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=FAISALREHMAN-AI&show_icons=true&theme=github_dark&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" />
+&nbsp;&nbsp;
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FAISALREHMAN-AI&layout=compact&theme=github_dark&hide_border=true&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117&langs_count=6" />
+
+</div>
+
+---
+
+## 🎯 Open To
+
+```
+✅  Internships — AI / ML / Data Science
+✅  Junior AI Engineer / ML Engineer roles
+✅  Freelance projects (ML pipelines, chatbots, CV systems)
+📍  Lahore, Pakistan · Remote-friendly
+```
+
+---
+
+## 📬 Let's Connect
+
+<div align="center">
+
+**I build systems that go beyond notebooks — end-to-end, containerized, and production-ready.**
+If your team needs an AI engineer who ships — let's talk.
+
+[![Email](https://img.shields.io/badge/faisalrehhman9@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faisalrehhman9@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/linkedin.com/in/faisal--rehman--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faisal-rehman-ai)
+[![Portfolio](https://img.shields.io/badge/faisal--rehman.lovable.app-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://faisal-rehman.lovable.app)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=FAISALREHMAN-AI&color=58A6FF&style=flat-square&label=Profile+Views)
+
+*"Turning ML theory into systems that actually run in production."*
+
+</div>
