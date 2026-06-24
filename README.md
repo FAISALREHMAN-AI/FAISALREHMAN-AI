@@ -5,7 +5,7 @@
 # Building Intelligent Systems That Ship 🚀
 
 **BSCS Student @ Minhaj University Lahore · AI/ML Specialization**
-1 year of hands-on experience designing and deploying production-grade ML systems — from classical pipelines to deep learning, computer vision, and full-stack AI applications.
+2 year of hands-on experience designing and deploying production-grade ML systems — from classical pipelines to deep learning, computer vision, and full-stack AI applications.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-faisal--rehman.lovable.app-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://faisal-rehman.lovable.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-faisal--rehman--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faisal-rehman-ai)
