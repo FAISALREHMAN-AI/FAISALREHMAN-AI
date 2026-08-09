@@ -1,117 +1,201 @@
-<div align="center">
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Faisal%20Rehman&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Developer%20%7C%20ML%20Engineer%20%7C%20BSCS%20Student&descAlignY=56&descSize=18" width="100%"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+ML+Engineer;Full-Stack+AI+%7C+Django+%2B+React;Deep+Learning+%7C+PyTorch;Computer+Vision+%7C+YOLOv8;Open+to+Remote+Roles" alt="Typing SVG" />
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=7DD3FC&center=true&vCenter=true&width=680&lines=Multi-Agent+RAG+%7C+LangGraph+%7C+FastAPI;Deep+Reinforcement+Learning+%7C+PyTorch;AI+Chatbot+Systems+%7C+Django+REST+%7C+React;Building+production-grade+AI+systems;First-year+BSCS+%40+Minhaj+University+Lahore;Open+to+AI%2FML+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-# Faisal Rehman — AI & Full-Stack Engineer 🚀
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO%20WORK-AI%20%2F%20ML%20Internships-7dd3fc?style=for-the-badge&labelColor=0f172a&color=7dd3fc" />
+</p>
 
-**BSCS Student @ Minhaj University Lahore · AI/ML Specialization**  
-2+ years of hands-on experience designing and deploying production-grade ML systems — from classical pipelines to deep learning, computer vision, and full-stack AI applications.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-faisal--rehman.lovable.app-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://faisal-rehman.lovable.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-faisal--rehman--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faisal-rehman-ai)
-[![Email](https://img.shields.io/badge/Email-faisalrehhman9@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faisalrehhman9@gmail.com)
-[![Fiverr](https://img.shields.io/badge/Fiverr-stackmins-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://fiverr.com/stackmins)
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=FAISALREHMAN-AI&style=flat-square&color=7dd3fc&label=Profile+Views" />
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/FAISALREHMAN-AI?style=flat-square&color=7dd3fc&labelColor=0f172a&label=Followers" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+## 🧬 Who I Am
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-Advanced-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Deep Learning & ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-**Full-Stack & MLOps**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
+```typescript
+const faisalRehman = {
+  title:           "AI Developer & ML Engineer",
+  university:      "Minhaj University Lahore — BSCS (Oct 2024 →)",
+  stack: {
+    languages:     ["Python", "C++", "SQL", "Java"],
+    frontend:      ["React", "Next.js", "Tailwind CSS", "Framer Motion"],
+    backend:       ["FastAPI", "Django REST Framework"],
+    aiml:          ["PyTorch", "TensorFlow", "LangGraph", "LangChain", "MLflow"],
+    infra:         ["Docker", "Qdrant", "BM25", "SSE Streaming"],
+    devtools:      ["Git", "GitHub", "Postman", "VS Code"],
+  },
+  launchedProjects: [
+    "multi-agent-rag-synthesizer — Enterprise LangGraph RAG platform (live on Vercel)",
+    "drlightrecovery              — Deep RL applied to light/image recovery",
+    "MINDBOT                      — AI chatbot system",
+    "SmartAssist                  — Claude-style AI assistant (Django REST + React)",
+  ],
+  currentCourses:  ["OOP in C++", "DBMS", "DSA", "Digital Logic Design", "Theory of Automata"],
+  status:          "First-year student shipping production-grade AI systems",
+  openTo:          ["AI/ML internships", "open-source collaboration", "research projects"],
+};
+```
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Stack | Live | Highlights |
-|--------|-------|------|------------|
-| 🤖 **MindBot — AI Chatbot** | Django · React · LLaMA 3.3 · Groq · JWT | [**Live Demo**](https://mindbot-stackmind.netlify.app) | Full-stack AI chatbot with Google/GitHub OAuth, multi-session chat history, deployed on Netlify + Railway |
-| 💬 **SmartAssist Chatbot** | Django · React · Gemini · Groq · Docker | — | Decoupled full-stack AI with server-side token auth & PostgreSQL sessions |
-| 👁️ **NIDS using YOLOv8** | YOLOv8 Nano · OpenCV · Python | — | Real-time edge inference at 30+ FPS with threat confidence overlay |
-| 📈 **LSTM Stock Forecasting** | PyTorch · FastAPI · MLflow · Docker | — | Production MLOps engine with model registry & Docker-packaged retraining |
-| 🧠 **Deep Learning Suite** | PyTorch · ANN · CNN · RNN | — | Churn prediction, plant disease CV, and sequential data pipelines |
-| 🔐 **Fraud Detection** | Scikit-Learn · SMOTE · Ensemble | — | Imbalanced-class financial anomaly detection with 87%+ R² |
-| 📊 **Customer Segmentation** | K-Means · Matplotlib · Seaborn | — | Retail behavior clustering with Elbow Method optimization |
+### 🤖 Multi-Agent RAG & Knowledge Synthesizer
+
+<p align="left">
+  <a href="https://github.com/FAISALREHMAN-AI/multi-agent-rag-synthesizer">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FAISALREHMAN-AI&repo=multi-agent-rag-synthesizer&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
+  </a>
+</p>
+
+Enterprise-grade SaaS platform that ingests multi-source documents (PDFs, URLs, GitHub repos), runs autonomous **LangGraph multi-agent workflows** with Hybrid Dense + BM25 RRF search, streams real-time execution via SSE, and benchmarks output quality with Ragas.
+
+| Layer | Technology |
+|---|---|
+| Orchestration | LangGraph (Researcher → Writer → Reviewer loop) |
+| Search Engine | Hybrid Dense Vectors + BM25 RRF (Qdrant) |
+| API | FastAPI + SSE streaming |
+| Frontend | Next.js + Framer Motion |
+| Quality Eval | Ragas (Faithfulness, Relevance, Precision, Recall) |
+| Deployment | Docker + Vercel + Render |
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-7dd3fc?style=flat-square&logo=vercel&logoColor=white&labelColor=0f172a)](https://multi-agent-rag-synthesizer.vercel.app/)
+[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=flat-square&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/multi-agent-rag-synthesizer)
 
 ---
 
-## 🟢 Currently Building
+### 💡 DRL Light Recovery
 
-```python
-current_project = {
-    "name"   : "MindBot — Full Stack AI Chatbot",
-    "stack"  : ["Django REST Framework", "React.js", "Groq API", "LLaMA 3.3", "Tailwind CSS"],
-    "status" : "✅ Deployed & Live",
-    "live"   : "https://mindbot-stackmind.netlify.app",
-    "next"   : "Adding voice input, file uploads, and custom AI personas"
-}
-```
+<p align="left">
+  <a href="https://github.com/FAISALREHMAN-AI/drlightrecovery">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FAISALREHMAN-AI&repo=drlightrecovery&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
+  </a>
+</p>
+
+Deep Reinforcement Learning applied to low-light image and signal recovery — training an agent to learn optimal enhancement policies directly from reward feedback.
+
+| Layer | Technology |
+|---|---|
+| Framework | PyTorch |
+| Approach | Deep Reinforcement Learning |
+| Domain | Computer Vision / Image Processing |
+| Language | Python |
+
+[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=flat-square&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/drlightrecovery)
+
+---
+
+### 🧠 MINDBOT
+
+<p align="left">
+  <a href="https://github.com/FAISALREHMAN-AI/MINDBOT">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FAISALREHMAN-AI&repo=MINDBOT&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
+  </a>
+</p>
+
+AI-powered conversational chatbot system built to handle intelligent multi-turn dialogue.
+
+| Layer | Technology |
+|---|---|
+| Language | Python |
+| AI Layer | LLM API integration |
+| Interface | Chat / Conversational UI |
+
+[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=flat-square&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/MINDBOT)
+
+---
+
+## 🧰 Tech Stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,java&theme=dark" />
+</p>
+
+**Frontend**
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
+</p>
+
+**Backend & Infra**
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,django,docker&theme=dark" />
+</p>
+
+**AI / ML**
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" />
+</p>
+
+**Dev Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
+</p>
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=FAISALREHMAN-AI&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=cdd6f4&hide_border=false&count_private=true" height="170" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FAISALREHMAN-AI&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&text_color=cdd6f4&hide_border=false&langs_count=8" height="170" />
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=FAISALREHMAN-AI&show_icons=true&theme=github_dark&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&bg_color=0D1117" />
-&nbsp;&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FAISALREHMAN-AI&layout=compact&theme=github_dark&hide_border=true&title_color=58A6FF&text_color=C9D1D9&bg_color=0D1117&langs_count=6" />
-
-</div>
-
----
-
-## 🎯 Open To
-
-```
-✅  Remote AI / ML Engineer roles
-✅  Full-Stack AI Developer positions
-✅  Internships — AI / ML / Data Science
-✅  Freelance projects (chatbots, ML pipelines, CV systems)
-📍  Lahore, Pakistan · Remote-friendly · Available immediately
-```
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=FAISALREHMAN-AI&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc&sideLabels=cdd6f4&dates=cdd6f4" />
+</p>
 
 ---
 
-## 📬 Let's Connect
+## 🏆 GitHub Trophies
 
-<div align="center">
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=FAISALREHMAN-AI&theme=nord&no-frame=true&no-bg=true&margin-w=8&column=7" />
+</p>
 
-**I build systems that go beyond notebooks — end-to-end, deployed, and production-ready.**  
-If your team needs an AI engineer who ships — let's talk.
+---
 
-[![Email](https://img.shields.io/badge/faisalrehhman9@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faisalrehhman9@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin.com/in/faisal--rehman--ai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/faisal-rehman-ai)
-[![Portfolio](https://img.shields.io/badge/faisal--rehman.lovable.app-58A6FF?style=for-the-badge&logo=vercel&logoColor=white)](https://faisal-rehman.lovable.app)
+## 📈 Contribution Activity
 
-<br/>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FAISALREHMAN-AI&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&bg_color=2e3440&hide_border=true" width="100%" />
+</p>
 
-![Profile Views](https://komarev.com/ghpvc/?username=FAISALREHMAN-AI&color=58A6FF&style=flat-square&label=Profile+Views)
+---
 
-*"Turning ML theory into systems that actually run in production."*
+## 🤝 Connect
 
-</div>
+<p align="center">
+  <a href="https://linkedin.com/in/faisal-rehman-ai">
+    <img src="https://img.shields.io/badge/LinkedIn-Faisal%20Rehman-7dd3fc?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f172a" />
+  </a>
+  &nbsp;
+  <a href="mailto:faisalrehhman9@gmail.com">
+    <img src="https://img.shields.io/badge/Email-faisalrehhman9%40gmail.com-7dd3fc?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" />
+  </a>
+  &nbsp;
+  <a href="https://faisal-rehman.lovable.app">
+    <img src="https://img.shields.io/badge/Portfolio-faisal--rehman.lovable.app-7dd3fc?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/FAISALREHMAN-AI">
+    <img src="https://img.shields.io/badge/GitHub-FAISALREHMAN--AI-7dd3fc?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=120&section=footer" width="100%"/>
+</p>
