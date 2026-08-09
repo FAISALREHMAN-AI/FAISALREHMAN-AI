@@ -1,4 +1,4 @@
-<p align="center">
+<img width="935" height="247" alt="image" src="https://github.com/user-attachments/assets/30feffa0-6fee-4f0c-809f-66271bed1560" /><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Faisal%20Rehman&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Engineer&descAlignY=56&descSize=18" width="100%"/>
 </p>
 
@@ -26,27 +26,34 @@
 const faisalRehman = {
   title:           "Full-Stack Developer & AI/ML Engineer",
   university:      "Minhaj University Lahore — BSCS (Oct 2024 → Present)",
-  contact:         "faisalrehhman9@gmail.com | +92 310 6755654",
+  location:        "Lahore, Pakistan",
+  contact:         "faisalrehhman9@gmail.com  |  +92 310 6755654",
 
   fullStack: {
-    frontend:      ["React.js (Vite)", "Next.js", "Axios", "HTML", "Tailwind CSS", "Framer Motion"],
+    frontend:      ["React.js (Vite)", "Next.js", "Axios", "Tailwind CSS", "Framer Motion", "HTML"],
     backend:       ["Django REST Framework", "FastAPI", "Token Auth", "CORS", "Gunicorn"],
     devops:        ["Docker", "Docker Compose", "Railway", "Vercel", "Render", "Git/GitHub"],
   },
 
-  aiml: {
+  aiAndML: {
     frameworks:    ["PyTorch", "TensorFlow", "Keras", "Scikit-Learn"],
-    architectures: ["ANN", "CNN", "RNN", "LSTM", "Random Forest", "LangGraph Multi-Agent"],
+    architectures: ["ANN", "CNN", "RNN", "LSTM", "Random Forest", "LangGraph Multi-Agent RAG"],
     dataEng:       ["NumPy", "Pandas", "OpenCV", "SMOTE", "StandardScaler", "Matplotlib", "Seaborn"],
   },
 
   languages:       ["Python (Advanced)", "C++", "SQL", "Java", "HTML"],
 
-  projects: [
-    "SmartAssist       — Full-stack AI chatbot (Django + React + Groq Llama 3) [LIVE]",
-    "RAG Synthesizer   — Multi-agent LangGraph platform (FastAPI + Next.js)    [LIVE]",
-    "NIDS              — Network Intrusion Detection, 99.9% accuracy on NSL-KDD",
-    "Deep Learning Suite — ANN/CNN/RNN from scratch on Kaggle datasets",
+  repos: [
+    "multi-agent-rag-synthesizer  — Enterprise LangGraph RAG platform  [LIVE on Vercel]",
+    "SMARTASSIST_CHATBOT-API      — Full-stack AI chatbot (Django + React + Gemini 2.5 Flash)",
+    "NETWORK_INTRUSION_DETECTION_YOLO — NIDS, Random Forest, 99.9% accuracy on NSL-KDD",
+    "DL_PROJECTS                  — ANN, CNN, RNN from scratch (PyTorch + TensorFlow + Keras)",
+    "ML_PROJECTS                  — End-to-end ML portfolio: classification, regression, CV",
+  ],
+
+  education: [
+    "BSCS — Minhaj University Lahore (Oct 2024 → Present)",
+    "ICS Physics — Aspire College, Jauharabad (2022–2024)",
   ],
 
   currentCourses:  ["OOP in C++", "DBMS", "DSA", "Digital Logic Design", "Theory of Automata"],
@@ -58,30 +65,7 @@ const faisalRehman = {
 
 ## 🚀 Featured Projects
 
-### 💬 SmartAssist — Full-Stack AI Chatbot Platform
-
-<p align="left">
-  <a href="https://github.com/FAISALREHMAN-AI/MINDBOT">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FAISALREHMAN-AI&repo=MINDBOT&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
-  </a>
-</p>
-
-Decoupled full-stack AI chatbot — Django REST backend proxies to **Groq API (Meta Llama 3)**, React.js (Vite) frontend handles real-time chat. Token-based auth, session management, Dockerized with Compose, deployed live on Railway with automatic DB migrations.
-
-| Layer | Technology |
-|---|---|
-| Backend | Django REST Framework + Gunicorn |
-| Frontend | React.js (Vite) + Axios |
-| AI Layer | Groq API — Meta Llama 3 |
-| Auth | Token Auth (DRF) + env-secured secrets |
-| Deployment | Docker Compose → Railway (live) |
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Railway-7dd3fc?style=flat-square&logo=railway&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/MINDBOT)
-[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=flat-square&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/MINDBOT)
-
----
-
-### 🤖 Multi-Agent RAG & Knowledge Synthesizer
+### 🤖 Multi-Agent RAG & Knowledge Synthesizer *(Not on CV yet — newest project)*
 
 <p align="left">
   <a href="https://github.com/FAISALREHMAN-AI/multi-agent-rag-synthesizer">
@@ -89,41 +73,105 @@ Decoupled full-stack AI chatbot — Django REST backend proxies to **Groq API (M
   </a>
 </p>
 
-Enterprise-grade platform that ingests multi-source documents (PDFs, URLs, GitHub repos), orchestrates autonomous **LangGraph multi-agent workflows** (Researcher → Writer → Reviewer), serves a real-time SSE stream, and benchmarks quality via Ragas — fully deployed on Vercel + Render.
+Enterprise-grade SaaS platform — ingests PDFs, URLs, and GitHub repos, runs autonomous **LangGraph multi-agent workflows** (Researcher → Writer → Reviewer self-correction loop), streams real-time execution via SSE, and evaluates output quality with Ragas benchmarks. Deployed live on Vercel + Render.
 
 | Layer | Technology |
 |---|---|
 | Backend | FastAPI + SSE streaming |
 | Frontend | Next.js + Framer Motion |
-| AI Orchestration | LangGraph (multi-agent loop) |
+| Orchestration | LangGraph (multi-agent state machine) |
 | Search | Hybrid Dense Vectors + BM25 RRF (Qdrant) |
-| Quality Eval | Ragas — Faithfulness, Relevance, Precision |
-| Deployment | Docker → Vercel + Render (live) |
+| Quality Eval | Ragas — Faithfulness, Relevance, Precision, Recall |
+| Deployment | Docker → Vercel + Render |
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-7dd3fc?style=flat-square&logo=vercel&logoColor=white&labelColor=0f172a)](https://multi-agent-rag-synthesizer.vercel.app/)
 [![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=flat-square&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/multi-agent-rag-synthesizer)
 
 ---
 
-### 🛡️ Network Intrusion Detection System (NIDS)
+### 💬 SmartAssist — Full-Stack AI Chatbot Platform
 
 <p align="left">
-  <a href="https://github.com/FAISALREHMAN-AI/drlightrecovery">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FAISALREHMAN-AI&repo=drlightrecovery&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
+  <a href="https://github.com/FAISALREHMAN-AI/SMARTASSIST_CHATBOT-API">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FAISALREHMAN-AI&repo=SMARTASSIST_CHATBOT-API&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
   </a>
 </p>
 
-Random Forest classifier on the NSL-KDD benchmark — **99.9% accuracy** on 25,195 test records across 5 threat classes (DoS, Probe, R2L, U2R, Normal). End-to-end ML pipeline with preprocessing, `.pkl` serialization, and a CLI inference script with `--csv` batch mode.
+Decoupled full-stack AI chatbot — Django REST backend proxies to **Google Gemini 2.5 Flash**, React.js (Vite) frontend handles real-time chat. Token-based auth (DRF), session management, secrets via environment variables. Containerized with Docker Compose, deployed live on Railway with automatic DB migrations on startup.
+
+| Layer | Technology |
+|---|---|
+| Backend | Django REST Framework + Gunicorn |
+| Frontend | React.js (Vite) + Axios |
+| AI Layer | Google Gemini 2.5 Flash API |
+| Auth | Token Auth (DRF) + env-secured secrets |
+| Deployment | Docker Compose → Railway (live) |
+
+[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=flat-square&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/SMARTASSIST_CHATBOT-API)
+
+---
+
+### 🛡️ Network Intrusion Detection System (NIDS)
+
+<p align="left">
+  <a href="https://github.com/FAISALREHMAN-AI/NETWORK_INTRUSION_DETECTION_YOLO">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FAISALREHMAN-AI&repo=NETWORK_INTRUSION_DETECTION_YOLO&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
+  </a>
+</p>
+
+Production-grade NIDS using Random Forest on **NSL-KDD — 99.9% accuracy** on 25,195 test records across 5 threat classes (DoS, Probe, R2L, U2R, Normal). End-to-end ML pipeline with preprocessing, `.pkl` serialization, CLI inference script with `--csv` batch mode, and a real-time live firewall inference simulator.
 
 | Layer | Technology |
 |---|---|
 | Model | Random Forest (Scikit-Learn) |
-| Data | NSL-KDD Dataset |
+| Dataset | NSL-KDD benchmark |
 | Pipeline | StandardScaler, LabelEncoder, SMOTE |
-| Inference | CLI script + batch CSV mode |
-| Language | Python 3.11 |
+| Inference | CLI + batch CSV mode + live firewall simulator |
+| Language | Python 3.11 + Jupyter Notebook |
 
-[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=flat-square&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/drlightrecovery)
+[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=flat-square&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/NETWORK_INTRUSION_DETECTION_YOLO)
+
+---
+
+### 🧠 Deep Learning Suite — ANN / CNN / RNN
+
+<p align="left">
+  <a href="https://github.com/FAISALREHMAN-AI/DL_PROJECTS">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FAISALREHMAN-AI&repo=DL_PROJECTS&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
+  </a>
+</p>
+
+Production-grade Deep Learning projects built from scratch — Bank Customer Churn Prediction (ANN with custom neural layers), Plant Disease Classification (CNN), and sequence models (RNN/LSTM). Standardized preprocessing pipelines with accuracy/loss tracking across train/val/test splits on real Kaggle datasets.
+
+| Layer | Technology |
+|---|---|
+| Frameworks | PyTorch + TensorFlow + Keras |
+| Architectures | ANN, CNN, RNN, LSTM |
+| Datasets | Real-world Kaggle datasets |
+| Tracking | Train / val / test accuracy & loss |
+
+[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=flat-square&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/DL_PROJECTS)
+
+---
+
+### 📊 Machine Learning Portfolio
+
+<p align="left">
+  <a href="https://github.com/FAISALREHMAN-AI/ML_PROJECTS">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FAISALREHMAN-AI&repo=ML_PROJECTS&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" />
+  </a>
+</p>
+
+Comprehensive portfolio of end-to-end ML projects solving real-world problems — classification, regression, clustering, and computer vision pipelines using Python and Scikit-Learn on real datasets.
+
+| Layer | Technology |
+|---|---|
+| Frameworks | Scikit-Learn, Pandas, NumPy |
+| Problem Types | Classification, Regression, Clustering, CV |
+| Preprocessing | SMOTE, StandardScaler, LabelEncoder |
+| Visualization | Matplotlib, Seaborn |
+
+[![Code](https://img.shields.io/badge/Code-GitHub-7dd3fc?style=flat-square&logo=github&logoColor=white&labelColor=0f172a)](https://github.com/FAISALREHMAN-AI/ML_PROJECTS)
 
 ---
 
