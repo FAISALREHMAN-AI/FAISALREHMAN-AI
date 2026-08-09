@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=7DD3FC&center=true&vCenter=true&width=700&lines=Django+REST+%7C+React.js+%7C+Docker+%7C+Railway;Building+full-stack+AI-powered+web+apps;LangGraph+%7C+FastAPI+%7C+Next.js+%7C+Vercel;PyTorch+%7C+TensorFlow+%7C+Scikit-Learn;End-to-end+systems+from+API+to+deployment;Open+to+Full-Stack+%26+AI%2FML+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=7DD3FC&center=true&vCenter=true&width=700&lines=Django+REST+%7C+React.js+%7C+Docker+%7C+Railway;LangGraph+%7C+FastAPI+%7C+Next.js+%7C+Vercel;PyTorch+%7C+TensorFlow+%7C+Keras+%7C+Scikit-Learn;Building+full-stack+AI-powered+web+apps;End-to-end+ML+%26+DL+pipelines+from+scratch;Open+to+Full-Stack+%26+AI%2FML+Internships+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
